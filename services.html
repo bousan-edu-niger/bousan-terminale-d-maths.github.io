@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOUSAN APPS &amp; BOUSAN SERVICES — BousanTeX, LaTeX &amp; Analyse Statistique</title>
+  <style>
+    :root { --blue-dark: #0F2942; --blue: #1A4B7A; --green: #189156; --green-dark: #0D5C36; --bg: #F4F7FA; --card: #FFFFFF; --text: #1E293B; --muted: #475569; --border: #E2E8F0; --soft-bg: #F8FAFC; }
+    body.dark { --bg: #0B1120; --card: #111827; --text: #F1F5F9; --muted: #94A3B8; --border: #1F2937; --soft-bg: #1E293B; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .topbar { background: linear-gradient(135deg, var(--blue-dark), #103846, var(--green-dark)); color: #FFF; padding: 0.9rem 1.25rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; }
+    .topbar a { color: #A7F3D0; text-decoration: none; font-weight: 700; font-size: 0.92rem; }
+    .theme-btn { background: rgba(255,255,255,0.16); color: #FFF; border: 1px solid rgba(255,255,255,0.3); padding: 0.35rem 0.8rem; border-radius: 8px; cursor: pointer; font-weight: 600; }
+    header { background: linear-gradient(135deg, var(--blue-dark), #103846, var(--green-dark)); color: #FFF; padding: 2.5rem 1.25rem 3.2rem; text-align: center; border-top: 1px solid rgba(255,255,255,0.1); }
+    .badge { display: inline-block; background: rgba(255,255,255,0.14); color: #A7F3D0; font-weight: 700; font-size: 0.82rem; padding: 0.3rem 0.85rem; border-radius: 999px; margin-bottom: 0.85rem; }
+    header h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    header p { max-width: 720px; margin: 0 auto 1.4rem; color: #E2E8F0; font-size: 1.02rem; }
+    .btn { display: inline-block; padding: 0.78rem 1.4rem; border-radius: 10px; font-weight: 700; text-decoration: none; }
+    .btn-green { background: var(--green); color: #FFF; }
+    .btn-blue { background: var(--blue); color: #FFF; }
+    main { max-width: 980px; margin: 0 auto; padding: 2.2rem 1.25rem; }
+    section { margin-bottom: 2.6rem; }
+    h2 { font-size: 1.45rem; margin-bottom: 0.45rem; border-left: 5px solid var(--green); padding-left: 0.75rem; }
+    .subtitle { color: var(--muted); margin-bottom: 1.3rem; font-size: 0.96rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.35rem; box-shadow: 0 3px 10px rgba(15, 41, 66, 0.05); }
+    .card h3 { color: var(--green); font-size: 1.1rem; margin-bottom: 0.55rem; }
+    .card p, .card li { color: var(--muted); font-size: 0.94rem; }
+    .card ul { padding-left: 1.15rem; margin-top: 0.4rem; }
+    .card li { margin-bottom: 0.4rem; }
+    .deliverable { margin-top: 1rem; background: var(--soft-bg); border: 1px dashed var(--border); border-radius: 10px; padding: 0.85rem 1rem; font-size: 0.9rem; }
+    .contact-box { background: var(--card); border: 1px solid var(--border); border-top: 4px solid var(--green); border-radius: 14px; padding: 1.6rem; text-align: center; }
+    .contact-numbers { margin: 0.9rem 0 1.2rem; font-size: 0.96rem; color: var(--muted); }
+    footer { background: var(--blue-dark); color: #CBD5E1; text-align: center; padding: 1.8rem 1rem; font-size: 0.88rem; }
+    footer a { color: #A7F3D0; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <a href="index.html">← Retour aux Maths de Terminale D</a>
+    <button class="theme-btn" onclick="document.body.classList.toggle('dark')">🌓 Mode Sombre</button>
+  </div>
+
+  <header>
+    <div class="badge">BOUSAN APPS &amp; BOUSAN SERVICES — ÉDITION &amp; ANALYSE DE DONNÉES</div>
+    <h1>Studio LaTeX Mobile &amp; Prestations Scientifiques</h1>
+    <p>Solutions numériques et accompagnement académique pour élèves, étudiants (Licence, Master, Doctorat), enseignants et chercheurs à Niamey et à l'international.</p>
+    <a href="https://github.com" class="btn btn-green">
+      ⬇ Télécharger BousanTeX v2.2 (APK Android Gratuit)
+    </a>
+  </header>
+
+  <main>
+    <section id="bousantex">
+      <h2>📱 BousanTeX v2.2 — Éditeur &amp; Compilateur LaTeX sur Android</h2>
+      <p class="subtitle">Rédigez, compilez et exportez vos documents LaTeX partout, avec ou sans connexion Internet.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>⚡ Mode Local Hors-Ligne</h3>
+          <p>Compilez vos cours, devoirs et figures directement sur votre téléphone sans Internet grâce au cache local des paquets standards (TikZ, pgfplots, amsmath, tcolorbox, babel).</p>
+        </div>
+        <div class="card">
+          <h3>☁️ Mode Cloud Scientifique Complet</h3>
+          <p>Basculement automatique vers le serveur Cloud pour les paquets avancés : PSTricks, gnuplot (\tkzFct), pgfornament, ProfLycee, bclogo, beautybook, bibliographies (Biber/BibTeX) et index.</p>
+        </div>
+        <div class="card">
+          <h3>📂 Projets ZIP &amp; Auto-Sync</h3>
+          <p>Importez des archives .zip multi-dossiers, exportez tout votre projet (.tex + .pdf + ressources) en un clic et synchronisez automatiquement vos fichiers sur Google Drive, Dropbox ou Box.</p>
+        </div>
+      </div>
+    </section>
+    <section id="latex-services">
+      <h2>🎓 Saisie, Rédaction &amp; Mise en page Scientifique sous LaTeX</h2>
+      <p class="subtitle">Une présentation irréprochable et prête pour l'impression ou la soutenance.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>1. Supports pédagogiques &amp; Édition scolaire</h3>
+          <ul>
+            <li><strong>Épreuves et évaluations :</strong> Saisie de séries d'exercices, fiches de TD, devoirs surveillés, compositions et examens blancs (Collège, Lycée, Supérieur).</li>
+            <li><strong>Édition d'ouvrages :</strong> Conception complète de manuels scolaires, recueils d'annales (BEPC, Baccalauréat) et fascicules de cours corrigés.</li>
+            <li><strong>Mise en page structurée :</strong> Création d'encadrés pédagogiques (définitions, propriétés, méthodes, résumés) prêts pour l'imprimerie.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>2. Mémoires, thèses et soutenances</h3>
+          <ul>
+            <li><strong>Travaux universitaires :</strong> Rédaction et mise en page de mémoires de Licence et Master (Mathématiques, Économie, Statistique, Santé publique...), thèses de Doctorat et rapports de stage.</li>
+            <li><strong>Articles scientifiques :</strong> Mise en forme selon les gabarits des revues académiques.</li>
+            <li><strong>Soutenance (LaTeX Beamer) :</strong> Réalisation de diaporamas clairs et structurés.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>3. Transcription technique, graphiques et dépannage</h3>
+          <ul>
+            <li><strong>Transcription fidèle :</strong> Saisie sous LaTeX à partir de notes manuscrites, photos, documents scannés, fichiers PDF ou Word.</li>
+            <li><strong>Figures et courbes (TikZ / PGFPlots) :</strong> Constructions géométriques codées, arbres de probabilité, tableaux de variations et représentations graphiques.</li>
+            <li><strong>Correction de code :</strong> Résolution d'erreurs de compilation et amélioration de documents LaTeX existants.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="deliverable">
+        <strong>✓ Livrables :</strong> Fichier PDF prêt à imprimer + Code source (<code>.tex</code>) propre et structuré • Travail soigné et vérifié • Respect des délais convenus • Confidentialité garantie.
+      </div>
+    </section>
+
+    <section id="statistiques">
+      <h2>📊 Traitement et Analyse Statistique de Données</h2>
+      <p class="subtitle">Logiciels maîtrisés : <strong>R • Stata • SPSS • Excel • KoboToolbox • CSPro</strong></p>
+      <div class="grid">
+        <div class="card">
+          <h3>1. Collecte, structuration et apurement de bases</h3>
+          <ul>
+            <li><strong>Collecte numérique :</strong> Conception et déploiement de questionnaires sur KoboToolbox et CSPro (masques de saisie, filtres et contrôles de cohérence).</li>
+            <li><strong>Structuration et nettoyage :</strong> Importation, fusion de fichiers, traitement des doublons, valeurs manquantes et valeurs aberrantes.</li>
+            <li><strong>Recodage et indicateurs :</strong> Création de nouvelles variables, scores et indicateurs composites adaptés à votre étude.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>2. Analyses descriptives, tests et modélisation</h3>
+          <ul>
+            <li><strong>Statistiques descriptives :</strong> Tris à plat, tableaux croisés et graphiques clairs prêts à intégrer dans vos documents.</li>
+            <li><strong>Tests statistiques :</strong> Khi-deux (&chi;&sup2;), Student, ANOVA, corrélations et tests non paramétriques.</li>
+            <li><strong>Modélisation et domaines traités :</strong> Régressions (linéaire, logistique), économétrie, analyses factorielles (ACP, ACM) — enquêtes ménages, santé publique, économie, éducation et démographie.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>3. Interprétation rédigée et préparation à la soutenance</h3>
+          <ul>
+            <li><strong>Rédaction des résultats :</strong> Interprétation claire, rigoureuse et pédagogique de chaque tableau et graphique (livrable sous Word ou LaTeX).</li>
+            <li><strong>Accompagnement soutenance :</strong> Explication détaillée de la démarche statistique et des résultats pour préparer votre présentation devant le jury.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="deliverable">
+        <strong>✓ Livrables :</strong> Base apurée + Scripts commentés (R, .do Stata, SPSS) + Rapport d'analyse rédigé • Rigueur méthodologique • Confidentialité des données • Respect des délais.
+      </div>
+    </section>
+
+    <section class="contact-box">
+      <h3>BOUSAN SERVICES — Contactez-nous pour un devis ou une commande</h3>
+      <p style="color: var(--muted);">Envoyez vos fichiers (photos, manuscrits, Word, PDF ou bases de données d'étude) par email ou contactez-nous directement par téléphone.</p>
+      <div class="contact-numbers">
+        📞 <strong>Tél :</strong> <code>+227 88 53 62 79</code> &nbsp;|&nbsp; 💬 <strong>WhatsApp / Mobile Money :</strong> <code>+227 93 23 74 72</code><br />
+        <small>(Airtel Money • Orange Money • Moov Money • Amanata • MyNita • Wave)</small>
+      </div>
+      <a href="mailto:samriboubacar69@https://gmail.com" class="btn btn-blue">
+        ✉ Envoyer un Email à Samri Namata Boubacar
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>BOUSAN APPS &amp; BOUSAN SERVICES</strong> — Directeur : Samri Namata Boubacar • Niamey, Niger</p>
+    <p style="margin-top: 0.4rem;">Email : <a href="mailto:samriboubacar69@gmail.com">samriboubacar69@gmail.com</a> • <a href="index.html">Retour à l'espace Terminale D</a></p>
+  </footer>
+
+</body>
+</html>
