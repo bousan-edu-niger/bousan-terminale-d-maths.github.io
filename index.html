@@ -3,181 +3,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BOUSAN — Les Maths de la Terminale D</title>
-    
-    <!-- Configuration PWA Mobile -->
+    <title>BOUSAN — Terminale D</title>
     <meta name="theme-color" content="#0f4c81">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="manifest" href="manifest.json">
-    
-    <!-- Feuille de style unifiée -->
     <link rel="stylesheet" href="assets/css/style.css">
-
-    <!-- 🛠️ STYLES CORRECTIFS INTÉGRÉS : Élimine définitivement les conflits et bloque la hauteur -->
-    <style>
-        .bousan-modal {
-            display: flex !important;
-            position: fixed !important;
-            z-index: 9999 !important;
-            left: 0;
-            top: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(15, 23, 42, 0.75) !important; /* Crée l'effet de fond assombri */
-            align-items: center;
-            justify-content: center;
-            padding: 20px 10px;
-            box-sizing: border-box;
-            
-            /* État caché par défaut conforme au fichier CSS */
-            opacity: 0 !important;
-            pointer-events: none !important;
-            transition: opacity 0.3s ease-in-out;
-        }
-
-        /* État visible quand la classe est active */
-        .bousan-modal.is-open {
-            opacity: 1 !important;
-            pointer-events: auto !important;
-        }
-
-        /* Empêche la boîte blanche de s'étendre au-delà de l'écran visible */
-        .bousan-modal-content {
-            background: #ffffff !important;
-            border-radius: 12px !important;
-            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3) !important;
-            width: 100%;
-            max-width: 550px;
-            position: relative;
-            box-sizing: border-box;
-            
-            /* Sécurité ordinateur portable : fait scroller la boîte si elle est trop longue */
-            max-height: 90vh !important;
-            overflow-y: auto !important;
-            margin: 0 auto !important;
-        }
-    </style>
 </head>
 <body>
-
-    <!-- En-tête avec bouton de changement de mode dynamique -->
     <header>
-        <div class="nav-container" style="justify-content: space-between; max-width: 1200px; width: 100%;">
-            <div style="width: 100px;"></div>
-            
-            <div class="logo">
-                <h1 class="site-logo">BOUSAN — ÉDUCATION</h1>
-            </div>
-            
-            <button id="theme-toggle" onclick="toggleTheme()" style="background: none; border: 1px solid var(--border-color); font-size: 0.8rem; font-weight: 700; color: var(--text-main); cursor: pointer; padding: 0.3rem 0.6rem; border-radius: 6px;">Mode Sombre</button>
+        <div class="nav-container">
+            <div class="logo"><h1 class="site-logo">BOUSAN — ÉDUCATION</h1></div>
+            <button id="theme-toggle" onclick="toggleTheme()" style="background:none;border:1px solid var(--border-color);font-size:0.82rem;font-weight:700;color:var(--text-main);cursor:pointer;padding:0.35rem 0.65rem;border-radius:6px;">Mode sombre</button>
         </div>
     </header>
 
-    <!-- 🟢 BANNIÈRE VERT D'INSTALLATION PERSONNALISÉE PWA -->
-    <div id="pwa-install-container" style="display: none; background-color: #dcfce7; border: 1px solid #bbf7d0; padding: 15px; border-radius: 8px; margin: 15px auto; max-width: 1200px; color: #14532d; font-family: sans-serif; position: relative;">
-        <button onclick="document.getElementById('pwa-install-container').style.display='none'" style="position: absolute; top: 8px; right: 12px; background: none; border: none; font-size: 16px; cursor: pointer; color: #166534;">✕</button>
-        <div style="display: flex; align-items: center; gap: 12px; text-align: left;">
-            <div style="font-size: 24px;">📥</div>
-            <div>
-                <h4 style="margin: 0 0 3px 0; font-size: 15px; font-weight: bold; color: #14532d;">Application BOUSAN disponible</h4>
-                <p style="margin: 0 0 8px 0; font-size: 13px; color: #166534;">Installez-la sur votre écran pour réviser plus vite et accéder à vos cours hors-ligne.</p>
-                <button id="btn-installer-bousan" style="background-color: #15803d; color: white; border: none; padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;">
-                    Installer l'application
-                </button>
-            </div>
-        </div>
+    <div id="pwa-install-container" style="display:none;background:#dcfce7;border:1px solid #bbf7d0;padding:15px;border-radius:8px;margin:15px auto;max-width:1200px;color:#14532d;position:relative;">
+        <button onclick="document.getElementById('pwa-install-container').style.display='none'" style="position:absolute;top:8px;right:12px;background:none;border:none;font-size:16px;cursor:pointer;color:#166534;">✕</button>
+        <h4 style="margin:0 0 4px 0;font-size:15px;">Application BOUSAN disponible</h4>
+        <p style="margin:0 0 8px 0;font-size:13px;">Installez l'application sur votre écran pour réviser hors-ligne.</p>
+        <button id="btn-installer-bousan" style="background:#15803d;color:#fff;border:none;padding:6px 14px;font-size:13px;font-weight:700;border-radius:4px;cursor:pointer;">Installer</button>
     </div>
+
     <main class="container">
-        
-        <!-- Zone Hero (Titre Principal Centré) -->
         <section class="hero">
             <h2>BOUSAN</h2>
-            <p>Plateforme d'excellence en Mathématiques pour la Terminale D au Niger.</p>
+            <p>Plateforme de mathématiques pour la Terminale D au Niger.</p>
         </section>
 
-        <!-- POSITION 1 : BLOC D'ACTIVATION SÉCURISÉ (ACCÈS DIRECT EN HAUT) -->
         <section id="activation-gate" class="details-section gate-box">
-            <h3>🔑 Activation de l'Espace Premium</h3>
-            <p class="gate-intro">Activez votre licence unique pour débloquer votre Livre Complet et 43 ans d'annales officielles corrigées.</p>
-            
+            <h3>Activation de l'espace restreint</h3>
+            <p class="gate-intro">Activez votre licence unique pour ouvrir le livre complet et les annales corrigées.</p>
             <div class="form-activation">
                 <input type="text" id="activation-code" placeholder="Entrez votre code d'accès" autocomplete="off" spellcheck="false">
-                <button id="btn-validate-code" onclick="checkActivationCode()">Se connecter / Activer un code</button>
+                <button id="btn-validate-code" onclick="checkActivationCode()">Activer</button>
             </div>
             <p id="activation-message" class="gate-msg"></p>
-            
-            <div class="payment-info">
-                <span>💡 Accès Premium restreint à un seul appareil. Clé disponible via Airtel Money ou Orange Money auprès de l'administrateur.</span>
-            </div>
-
-            <!-- LE LIEN D'AIDE TECHNIQUE ET VISUEL -->
-            <p style="text-align: center; margin-top: 15px; font-size: 0.9rem; margin-bottom: 0;">
-                <a href="#" onclick="event.preventDefault(); toggleModal('modal-paiement')" style="color: #15803d; font-weight: bold; text-decoration: underline;">👉 Comment obtenir un code d'accès ?</a>
+            <p class="payment-info">Accès limité à un appareil. Code disponible via Airtel Money ou Orange Money.</p>
+            <p style="text-align:center;margin-top:12px;font-size:0.9rem;">
+                <a href="#" onclick="event.preventDefault();toggleModal('modal-paiement')" style="color:#15803d;font-weight:700;text-decoration:underline;">Comment obtenir un code d'accès ?</a>
             </p>
         </section>
 
-        <!-- ESPACE COMPTE CONNECTÉ -->
-        <section id="account-status" class="details-section gate-box" style="display: none; text-align: center;">
-            <h3>👤 Votre Compte BOUSAN</h3>
-            <p style="color: #15803d; font-weight: 700; margin: 0.5rem 0; text-align: center;">✅ Licence active — Accès Premium débloqué</p>
-            <button class="btn-math" style="background-color: #ef4444 !important; color: white !important; border: none; max-width: 200px; margin: 1rem auto 0 auto;" onclick="logoutDevice()">Se déconnecter</button>
+        <section id="account-status" class="details-section gate-box" style="display:none;text-align:center;">
+            <h3>Votre compte BOUSAN</h3>
+            <p style="color:#15803d;font-weight:700;margin:0.5rem 0;text-align:center;">Licence active — Accès débloqué</p>
+            <button class="btn-math" style="background:#ef4444 !important;max-width:200px;margin:1rem auto 0;" onclick="logoutDevice()">Se déconnecter</button>
         </section>
 
-        <!-- POSITION 2 : PRÉSENTATION DE LA PLATEFORME -->
         <section class="about-platform-section">
-            <h3>Présentation de la Plateforme</h3>
-            <p>
-                Retrouvez sur BOUSAN l'essentiel du programme de Mathématiques de Terminale D au Niger : fiches de cours, exercices corrigés, quiz et annales du Baccalauréat pour préparer sereinement vos examens.
-            </p>
+            <h3>Présentation de la plateforme</h3>
+            <p>Retrouvez sur BOUSAN l'essentiel du programme de mathématiques de Terminale D au Niger : fiches de cours, exercices corrigés, quiz et annales du baccalauréat pour préparer vos examens.</p>
         </section>
 
-        <!-- SECTION 3 : RESSOURCES EN ACCÈS GRATUIT -->
-        <h2 class="section-title text-free">📖 Ressources en Accès Libre</h2>
+        <h2 class="section-title text-free">Ressources en accès libre</h2>
         <section class="resources-grid">
             <div class="card math-pillar">
-                <h3>📚 Cours & Formules</h3>
-                <p>Résumés des propriétés et théorèmes du programme Niger.</p>
+                <h3>Fiches de cours</h3>
+                <p>Résumés des propriétés et théorèmes du programme du Niger.</p>
                 <a href="cours/index.html" class="btn btn-math">Ouvrir le cours</a>
             </div>
             <div class="card math-pillar">
-                <h3>📈 Exercices d'Analyse</h3>
-                <p>Problèmes sur les fonctions avec résolutions.</p>
+                <h3>Exercices</h3>
+                <p>Problèmes corrigés sur l'ensemble du programme.</p>
                 <a href="exercices/index.html" class="btn btn-math">S'entraîner</a>
             </div>
             <div class="card math-pillar">
-                <h3>⚡ Quiz de Vitesse</h3>
-                <p>QCM interactifs et tests de rapidité.</p>
-                <a href="quiz/index.html" class="btn btn-math">Lancer un Quiz</a>
+                <h3>Quiz</h3>
+                <p>Questions à choix multiples et tests de rapidité.</p>
+                <a href="quiz/index.html" class="btn btn-math">Lancer un quiz</a>
             </div>
         </section>
-
-        <!-- SECTION 4 : ESPACE PREMIUM -->
-        <h2 class="section-title text-premium">⭐ Contenus Haute Préparation (Premium)</h2>
+        <h2 class="section-title text-premium">Ressources en accès restreint</h2>
         <section id="premium-content" class="resources-grid">
             <div class="card highlight-card">
-                <h3>📘 Le Livre Complet de Tle D</h3>
-                <p>Cours approfondi, méthodes et exercices par l'enseignant.</p>
-                <a href="livre/index.html" class="btn btn-premium">Ouvrir le Livre</a>
+                <h3>Le livre complet de Tle D</h3>
+                <p>Cours approfondi, méthodes et exercices rédigés par l'enseignant.</p>
+                <a href="livre/index.html" class="btn btn-premium">Ouvrir le livre</a>
             </div>
             <div class="card highlight-card">
-                <h3>🎓 Annales du BAC D Niger</h3>
+                <h3>Annales du BAC D Niger</h3>
                 <p>Sujets et corrigés de 1983 à 2026.</p>
-                <a href="annales/index.html" class="btn btn-premium">Accéder aux Annales</a>
+                <a href="annales/index.html" class="btn btn-premium">Accéder aux annales</a>
             </div>
         </section>
     </main>
-        <section style="max-width: 820px; margin: 2rem auto; padding: 0 1rem;">
-    <div class="resources-grid" style="margin-top: 2rem;">
-      <div class="card math-pillar no-badge" style="width: 100%; max-width: 520px;">
-        <h3>🛠️ BOUSAN SERVICES</h3>
-        <p>Téléchargez notre application mobile <strong>BousanTeX v2.2</strong> (éditeur LaTeX sur Android) ou découvrez nos prestations : saisie sous LaTeX, analyse statistique de données, formations sur logiciels et préparation aux concours.</p>
-        <a href="services.html" class="btn-math">Découvrir l'espace →</a>
-      </div>
+
+    <div class="resources-grid" style="margin-top: 2rem; padding: 0 1rem;">
+        <div class="card math-pillar no-badge" style="width: 100%; max-width: 520px;">
+            <h3>BOUSAN SERVICES</h3>
+            <p>Téléchargez notre application mobile <strong>BousanTeX v2.2</strong> (éditeur LaTeX sur Android) ou découvrez nos prestations : saisie sous LaTeX, analyse statistique de données, formations sur logiciels et préparation aux concours.</p>
+            <a href="services.html" class="btn-math">Découvrir l'espace →</a>
+        </div>
     </div>
-    </section>
-    
-    <footer>
+
+   <footer>
         <p>© 2026 BOUSAN ÉDUCATION — TERMINALE D</p>
         <span class="footer-subtext">Directeur : Samri Namata Boubacar — <a href="mailto:samriboubacar69@gmail.com">samriboubacar69@gmail.com</a></span>
         <div class="legal-triggers">
@@ -185,8 +103,7 @@
             <button onclick="toggleModal('modal-mentions')">Mentions légales</button>
         </div>
     </footer>
-
-    <!-- Modales réglementaires (Avec styles et boutons de fermeture fonctionnels) -->
+<!-- Modales réglementaires (Avec styles et boutons de fermeture fonctionnels) -->
     <div id="modal-confidentialite" class="bousan-modal">
         <div class="bousan-modal-content" style="max-width: 500px; padding: 20px; font-family: sans-serif;">
             <button onclick="toggleModal('modal-confidentialite')" style="position: absolute; top: 12px; right: 15px; background: none; border: none; font-size: 1.3rem; color: #94a3b8; cursor: pointer;">✕</button>
