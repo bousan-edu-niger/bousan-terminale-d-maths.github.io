@@ -198,37 +198,42 @@
         </div>
     </div>
 
-    <!-- Fenêtre modale de paiement mise à jour -->
+   <!-- 💳 POP-UP MODE DE PAIEMENT BOUSAN COMPLÈTE ET LISIBLE -->
     <div id="modal-paiement" class="bousan-modal">
         <div class="bousan-modal-content" style="max-width: 550px; text-align: left; border-top: 5px solid #10b981; font-family: sans-serif; padding: 25px 20px 20px 20px;">
             
             <button onclick="toggleModal('modal-paiement')" style="position: absolute; top: 15px; right: 15px; background: none; border: none; font-size: 1.4rem; color: #94a3b8; cursor: pointer; line-height: 1; padding: 0;" title="Fermer">✕</button>
 
-            <h4 style="font-size: 1.3rem; color: #0f172a; margin-top: 0; margin-bottom: 12px;">
-                Tarifs et modes de paiement
+            <h4 style="font-size: 1.3rem; color: #0f172a; margin-top: 0; margin-bottom: 12px; display: flex; align-items: center; gap: 10px;">
+                <span>💳</span> Tarifs & Modes de paiement
             </h4>
             
             <div style="background: #f0fdf4; border-left: 4px solid #10b981; padding: 12px; border-radius: 6px; margin-bottom: 20px;">
                 <p style="color: #166534; font-size: 0.9rem; margin: 0; line-height: 1.5; font-weight: 600;">
-                    L'accès restreint est fixé à <b>1 000 FCFA par mois</b> ou <b>5 000 FCFA pour toute l'année scolaire</b>. Choisissez votre option ci-dessous.
+                    L'accès Premium est fixé à <b>1 000 FCFA / mois</b> ou <b>5 000 FCFA pour toute l'année scolaire</b>. Choisissez votre option ci-dessous.
                 </p>
             </div>
 
             <div style="background: #f8fafc; padding: 15px; border-radius: 8px; border: 1px solid #cbd5e1; margin-bottom: 15px;">
-                <h5 style="margin: 0 0 10px 0; color: #1e293b; font-size: 0.95rem; font-weight: bold;">Transfert mobile (Airtel, Orange, Amanata, MyNita ou Wave)</h5>
+                <h5 style="margin: 0 0 10px 0; color: #1e293b; font-size: 0.95rem; font-weight: bold;">📱 Airtel, Orange, Amanata, MyNita ou Wave</h5>
                 <p style="margin: 0 0 10px 0; font-size: 0.88rem; color: #475569; line-height: 1.4;">
-                    Effectuez votre transfert de <b>1 000 FCFA</b> (forfait mensuel) ou de <b>5 000 FCFA</b> (forfait annuel) sur le numéro unique de l'administrateur :
+                    Effectuez votre transfert de <b>1 000 FCFA</b> (forfait mensuel) ou de <b>5 000 FCFA</b> (forfait annuel) directement sur l'un des comptes de l'Administrateur :
                 </p>
-                <p style="margin: 0; padding: 8px 12px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; font-size: 0.95rem; color: #0f172a; font-weight: bold; font-family: monospace;">
-                    Numéro unique : +227 93 23 74 72
-                </p>
+                <ul style="margin: 0; padding-left: 20px; font-size: 0.88rem; color: #0f172a; line-height: 1.6; font-family: monospace;">
+                    <li><b>Airtel Money :</b> +227 88 53 62 79</li>
+                    <li><b>Wave / Amanata / MyNita :</b> +227 93 23 74 72</li>
+                </ul>
                 <p style="margin: 15px 0 0 0; font-size: 0.85rem; color: #15803d; font-weight: bold; line-height: 1.4;">
-                    Important : Envoyez la capture d'écran du reçu au +227 93 23 74 72 auprès du fondateur Samri Namata Boubacar afin de recevoir votre clé d'accès unique.
+                    ⚠️ Important : Cliquez sur le bouton ci-dessous pour envoyer la capture d'écran du reçu par WhatsApp à Samri Namata Boubacar afin de recevoir votre clé d'accès unique :
                 </p>
+                
+                <a href=" https://wa.me/message/BW52S6WRIJFPE1" target="_blank" style="display: block; text-align: center; background-color: #25d366; color: white; border: none; padding: 12px 20px; font-size: 0.88rem; font-weight: bold; border-radius: 6px; cursor: pointer; margin-top: 12px; text-decoration: none;">
+                    💬 Envoyer le reçu sur WhatsApp
+                </a>
             </div>
 
             <div style="background: #f8fafc; padding: 15px; border-radius: 8px; border: 1px solid #cbd5e1; margin-bottom: 20px;">
-                <h5 style="margin: 0 0 5px 0; color: #1e293b; font-size: 0.95rem; font-weight: bold;">Carte bancaire (Visa / Mastercard)</h5>
+                <h5 style="margin: 0 0 5px 0; color: #1e293b; font-size: 0.95rem; font-weight: bold;">💳 Carte bancaire (Visa / Mastercard)</h5>
                 <p style="margin: 0 0 12px 0; font-size: 0.85rem; color: #475569; line-height: 1.4;">
                     Payez en ligne de façon sécurisée. Votre clé d'accès sera générée et activée instantanément sur votre appareil.
                 </p>
@@ -241,7 +246,7 @@
         </div>
     </div>
 
-    <!-- JavaScript harmonisé avec la classe CSS .is-open -->
+    <!--  JAVASCRIPT HARMONISÉ AVEC LA CLASSE CSS .is-open -->
     <script>
         function toggleModal(id) {
             const modal = document.getElementById(id);
@@ -251,12 +256,13 @@
         }
     </script>
      
-    <!-- Liens CDN Firebase officiels -->
-    <script src="https://gstatic.com"></script>
-    <script src="https://gstatic.com"></script>
+     <!-- 🟢 VRAIS LIENS CDN GOOGLE OFFICIELS POUR LA PRODUCTION RÉELLE -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
 
-    <!-- Scripts locaux -->
-    <script src="assets/js/firebase-config.js"></script>
-    <script src="assets/js/app.js"></script>
+<!-- Vos scripts locaux -->
+<!-- Remplacer les anciens liens par les chemins avec dossiers -->
+<script src="assets/js/firebase-config.js"></script>
+<script src="assets/js/app.js"></script>
 </body>
 </html>
