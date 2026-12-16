@@ -273,7 +273,7 @@ body.dark-theme header {
     font-size: 1.02rem;
     color: var(--text-main);
     line-height: 1.7;
-    text-align: justify !important;
+    text-align: left !important;
     text-justify: inter-word;
 }
 /* ==========================================================================
@@ -325,7 +325,7 @@ body.dark-theme header {
     line-height: 1.5; 
     margin-bottom: 1.5rem; 
     flex-grow: 1; 
-    text-align: justify !important;
+    text-align: left !important;
     text-justify: inter-word;
 }
 
