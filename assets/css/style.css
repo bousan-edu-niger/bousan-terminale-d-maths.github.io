@@ -388,7 +388,6 @@ body.dark-theme header {
     border-radius: 6px; 
     letter-spacing: 0.05em;
 }
-.card.math-pillar::before { content: "OFFERT"; background: rgba(16, 185, 129, 0.1); color: #10b981; }
 .highlight-card::before { content: "PREMIUM"; background: rgba(6, 182, 212, 0.1); color: #06b6d4; }
 /* ==========================================================================
    6. FOOTER IMMERSIF SOMBRE & CONFIGURATION MODALES LÉGALES
