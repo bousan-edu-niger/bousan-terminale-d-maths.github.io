@@ -311,10 +311,11 @@ body.dark-theme header {
     box-shadow: var(--shadow-hover);
 }
 
-.resources-grid .card h3 { 
-    font-size: 1.25rem; 
-    font-weight: 900; 
-    margin-bottom: 0.6rem; 
+.resources-grid .card h3 {
+    font-size: 1.25rem;
+    font-weight: 900;
+    margin-bottom: 0.6rem;
+    padding-right: 4.5rem;
     letter-spacing: -0.2px;
 }
 
