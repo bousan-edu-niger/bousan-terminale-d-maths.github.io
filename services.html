@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BOUSAN APPS &amp; BOUSAN SERVICES — BousanTeX, LaTeX &amp; Analyse Statistique</title>
+  <title>BOUSAN SERVICES — BousanTeX, LaTeX &amp; Analyse Statistique</title>
   <style>
     :root { --blue-dark: #0F2942; --blue: #1A4B7A; --green: #189156; --green-dark: #0D5C36; --bg: #F4F7FA; --card: #FFFFFF; --text: #1E293B; --muted: #475569; --border: #E2E8F0; --soft-bg: #F8FAFC; }
     body.dark { --bg: #0B1120; --card: #111827; --text: #F1F5F9; --muted: #94A3B8; --border: #1F2937; --soft-bg: #1E293B; }
@@ -13,8 +13,19 @@
     .topbar a { color: #A7F3D0; text-decoration: none; font-weight: 700; font-size: 0.92rem; }
     .theme-btn { background: rgba(255,255,255,0.16); color: #FFF; border: 1px solid rgba(255,255,255,0.3); padding: 0.35rem 0.8rem; border-radius: 8px; cursor: pointer; font-weight: 600; }
     header { background: linear-gradient(135deg, var(--blue-dark), #103846, var(--green-dark)); color: #FFF; padding: 2.5rem 1.25rem 3.2rem; text-align: center; border-top: 1px solid rgba(255,255,255,0.1); }
-    .badge { display: inline-block; background: rgba(255,255,255,0.14); color: #A7F3D0; font-weight: 700; font-size: 0.82rem; padding: 0.3rem 0.85rem; border-radius: 999px; margin-bottom: 0.85rem; }
-    header h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+        .badge {
+      display: inline-block;
+      max-width: 100%;
+      background: rgba(255,255,255,0.14);
+      color: #A7F3D0;
+      font-weight: 700;
+      font-size: clamp(0.62rem, 2.3vw, 0.82rem);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+      margin-bottom: 0.85rem;
+    }
     header p { max-width: 720px; margin: 0 auto 1.4rem; color: #E2E8F0; font-size: 1.02rem; }
     .btn { display: inline-block; padding: 0.78rem 1.4rem; border-radius: 10px; font-weight: 700; text-decoration: none; }
     .btn-green { background: var(--green); color: #FFF; }
@@ -44,9 +55,9 @@
   </div>
 
   <header>
-    <div class="badge">BOUSAN APPS &amp; BOUSAN SERVICES — ÉDITION &amp; ANALYSE DE DONNÉES</div>
-    <h1> Application LaTeX Mobile &amp; Prestations Scientifiques</h1>
-    <p>Solutions numériques et accompagnement académique pour élèves, étudiants (Licence, Master, Doctorat), enseignants et chercheurs au Niger et à l'international.</p>
+        <div class="badge">BOUSAN SERVICES — ÉDUCATION • APPLICATIONS • ÉDITION LATEX • ANALYSE • FORMATIONS</div>
+    <h1>Applications, Édition LaTeX, Analyse Statistique &amp; Formations</h1>
+    <p>Solutions numériques, accompagnement académique et formations pratiques au Niger et à l'international.</p>
     <a href="https://github.com/bousan-edu-niger/bousantex-cloud/releases/download/v2.2/BousanTeX-v2.2-release.apk" class="btn btn-green" download="BousanTeX-v2.2-release.apk">
       ⬇ Télécharger BousanTeX v2.2 (APK Android)
     </a>
@@ -128,7 +139,7 @@
         <div class="card">
           <h3>3. Interprétation rédigée et préparation à la soutenance</h3>
           <ul>
-            <li><strong>Rédaction des résultats :</strong> Interprétation claire, rigoureuse et pédagogique de chaque tableau et graphique (livrable sous Word ou LaTeX).</li>
+            <li><strong>Rédaction des résultats :</strong> Interprétation claire et conforme aux résultats de chaque tableau et graphique (livrable sous Word ou LaTeX).</li>
             <li><strong>Accompagnement soutenance :</strong> Explication détaillée de la démarche statistique et des résultats pour préparer votre présentation devant le jury.</li>
           </ul>
         </div>
@@ -137,7 +148,33 @@
         <strong>✓ Livrables :</strong> Base apurée + Scripts commentés (R, <code>.do</code> Stata, SPSS) + Rapport d'analyse rédigé • Rigueur méthodologique • Confidentialité des données • Respect des délais.
       </div>
     </section>
-
+    <section id="formations">
+      <h2>Formations Pratiques &amp; Préparation aux Concours</h2>
+      <p class="subtitle">Ateliers individuels ou en groupe (en présentiel à Niamey ou à distance) adaptés à votre niveau.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>1. Rédaction Scientifique &amp; Bureautique</h3>
+          <ul>
+            <li><strong>Initiation &amp; Perfectionnement LaTeX :</strong> Prise en main sur Android (BousanTeX) et sur ordinateur, rédaction de rapports, mémoires et schémas TikZ.</li>
+            <li><strong>Suite Microsoft Office :</strong> Maîtrise avancée de <strong>Word</strong> (mise en page de mémoires), <strong>Excel</strong> (tableaux, formules, graphiques) et <strong>PowerPoint</strong> (présentations de soutenance).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>2. Logiciels Statistiques, Enquêtes &amp; Démographie</h3>
+          <ul>
+            <li><strong>Analyse statistique :</strong> Prise en main et traitement de données sous <strong>R</strong>, <strong>Stata</strong> et <strong>SPSS</strong>.</li>
+            <li><strong>Collecte &amp; Projections :</strong> Conception de questionnaires sur <strong>KoboToolbox</strong> et <strong>CSPro</strong>, et projections démographiques avec <strong>DemProj</strong>.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>3. Préparation aux Concours Internationaux</h3>
+          <ul>
+            <li><strong>Encadrement ciblé :</strong> Préparation méthodologique et entraînement intensif en mathématiques, statistique et culture scientifique pour les concours d'entrée aux grandes écoles et instituts internationaux.</li>
+            <li><strong>Suivi personnalisé :</strong> Annales corrigées, simulations d'épreuves et accompagnement jusqu'aux examens.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
     <section class="contact-box">
       <h3>BOUSAN SERVICES — Contactez-nous pour un devis ou une commande</h3>
       <p style="color: var(--muted);">Envoyez vos fichiers (photos, manuscrits, Word, PDF ou bases de données d'étude) par email ou contactez-nous directement par téléphone.</p>
@@ -152,7 +189,7 @@
   </main>
 
   <footer>
-    <p><strong>BOUSAN APPS &amp; BOUSAN SERVICES</strong> — Directeur : Samri Namata Boubacar • Niamey, Niger</p>
+    <p><strong>BOUSAN SERVICES</strong> — Samri Namata Boubacar • Niamey, Niger</p>
     <p style="margin-top: 0.4rem;">Email : <a href="mailto:samriboubacar69@gmail.com">samriboubacar69@gmail.com</a> • <a href="index.html">Retour à l'espace Terminale D</a></p>
   </footer>
 
