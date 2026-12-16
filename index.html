@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BOUSAN — Les mathématiques de la Terminale D</title>
-    
+    <title>BOUSAN Éducation — Maths en Terminale D</title>    
     <!-- Configuration PWA Mobile -->
     <meta name="theme-color" content="#0f4c81">
     <meta name="mobile-web-app-capable" content="yes">
@@ -71,7 +70,7 @@
         <button onclick="document.getElementById('pwa-install-container').style.display='none'" style="position: absolute; top: 8px; right: 12px; background: none; border: none; font-size: 16px; cursor: pointer; color: #166534;">Fermer</button>
         <div style="display: flex; align-items: center; gap: 12px; text-align: left;">
             <div>
-                <h4 style="margin: 0 0 3px 0; font-size: 15px; font-weight: bold; color: #14532d;">Application BOUSAN disponible</h4>
+                <h4 style="margin: 0 0 3px 0; font-size: 15px; font-weight: bold; color: #14532d;">Application BOUSAN Éducation disponible</h4>
                 <p style="margin: 0 0 8px 0; font-size: 13px; color: #166534;">Installez l'application sur votre écran pour réviser plus vite et accéder à vos cours hors ligne.</p>
                 <button id="btn-installer-bousan" style="background-color: #15803d; color: white; border: none; padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;">
                     Installer l'application
@@ -82,17 +81,16 @@
 
     <main class="container">
         
-        <!-- Zone Hero -->
+             <!-- Zone Hero -->
         <section class="hero">
-            <h2>BOUSAN</h2>
-            <p>Plateforme de mathématiques pour la Terminale D au Niger.</p>
+            <h2>MATHS EN TERMINALE D</h2>
+            <p>Plateforme pédagogique conforme au programme du Niger — BOUSAN Éducation.</p>
         </section>
 
         <!-- Bloc d'activation sécurisé -->
         <section id="activation-gate" class="details-section gate-box">
             <h3>Activation de l'espace restreint</h3>
-            <p class="gate-intro">Activez votre licence unique pour débloquer le livre complet (cours conforme au programme en vigueur, clair, détaillé avec méthodes pratique pour répondre aux questions accompagné avec des exemples, exercices d'applications et d'entraînement corrigés) et 43 ans d'annales de maths du baccalauréat série D au Niger corrigées.</p>
-            
+            <p class="gate-intro">Activez votre licence unique pour débloquer le livre complet (cours conforme au programme en vigueur, clair et détaillé, avec des méthodes pratiques pour répondre aux questions, accompagnées d'exemples ainsi que d'exercices d'application et d'entraînement corrigés) et 43 ans d'annales corrigées de mathématiques du baccalauréat série D au Niger.</p>            
             <div class="form-activation">
                 <input type="text" id="activation-code" placeholder="Entrez votre code d'accès" autocomplete="off" spellcheck="false">
                 <button id="btn-validate-code" onclick="checkActivationCode()">Se connecter / Activer un code</button>
@@ -108,21 +106,20 @@
             </p>
         </section>
 
-        <!-- Espace compte connecté -->
+               <!-- Espace compte connecté -->
         <section id="account-status" class="details-section gate-box" style="display: none; text-align: center;">
-            <h3>Votre compte BOUSAN</h3>
+            <h3>Votre compte BOUSAN Éducation</h3>
             <p style="color: #15803d; font-weight: 700; margin: 0.5rem 0; text-align: center;">Licence active — Accès restreint débloqué</p>
             <button class="btn-math" style="background-color: #ef4444 !important; color: white !important; border: none; max-width: 200px; margin: 1rem auto 0 auto;" onclick="logoutDevice()">Se déconnecter</button>
         </section>
-
         <!-- Présentation de la plateforme -->
         <section class="about-platform-section">
             <h3>Présentation de la plateforme</h3>
             <p>
-                Retrouvez sur BOUSAN l'essentiel du programme de mathématiques de Terminale D au Niger : fiches de cours, exercices corrigés, quiz et annales du baccalauréat pour préparer vos examens.
+                Retrouvez sur BOUSAN Éducation l'essentiel du programme de mathématiques de Terminale D au Niger : fiches de cours, exercices corrigés, quiz et annales du baccalauréat pour préparer vos examens.
             </p>
         </section>
-
+       
         <!-- Ressources en accès libre -->
         <h2 class="section-title text-free">Ressources en accès libre</h2>
         <section class="resources-grid">
@@ -198,42 +195,42 @@
         </div>
     </div>
 
-   <!-- 💳 POP-UP MODE DE PAIEMENT BOUSAN COMPLÈTE ET LISIBLE -->
+    <!-- Fenêtre modale de paiement -->
     <div id="modal-paiement" class="bousan-modal">
         <div class="bousan-modal-content" style="max-width: 550px; text-align: left; border-top: 5px solid #10b981; font-family: sans-serif; padding: 25px 20px 20px 20px;">
             
             <button onclick="toggleModal('modal-paiement')" style="position: absolute; top: 15px; right: 15px; background: none; border: none; font-size: 1.4rem; color: #94a3b8; cursor: pointer; line-height: 1; padding: 0;" title="Fermer">✕</button>
 
-            <h4 style="font-size: 1.3rem; color: #0f172a; margin-top: 0; margin-bottom: 12px; display: flex; align-items: center; gap: 10px;">
-                <span>💳</span> Tarifs & Modes de paiement
+            <h4 style="font-size: 1.3rem; color: #0f172a; margin-top: 0; margin-bottom: 12px;">
+                Tarifs et modes de paiement
             </h4>
             
             <div style="background: #f0fdf4; border-left: 4px solid #10b981; padding: 12px; border-radius: 6px; margin-bottom: 20px;">
                 <p style="color: #166534; font-size: 0.9rem; margin: 0; line-height: 1.5; font-weight: 600;">
-                    L'accès Premium est fixé à <b>1 000 FCFA / mois</b> ou <b>5 000 FCFA pour toute l'année scolaire</b>. Choisissez votre option ci-dessous.
+                    L'accès restreint est fixé à <b>1 000 FCFA par mois</b> ou <b>5 000 FCFA pour toute l'année scolaire</b>. Choisissez votre option ci-dessous.
                 </p>
             </div>
 
             <div style="background: #f8fafc; padding: 15px; border-radius: 8px; border: 1px solid #cbd5e1; margin-bottom: 15px;">
-                <h5 style="margin: 0 0 10px 0; color: #1e293b; font-size: 0.95rem; font-weight: bold;">📱 Airtel, Orange, Amanata, MyNita ou Wave</h5>
+                <h5 style="margin: 0 0 10px 0; color: #1e293b; font-size: 0.95rem; font-weight: bold;">Transfert mobile (Airtel, Amanata, MyNita ou Wave)</h5>
                 <p style="margin: 0 0 10px 0; font-size: 0.88rem; color: #475569; line-height: 1.4;">
-                    Effectuez votre transfert de <b>1 000 FCFA</b> (forfait mensuel) ou de <b>5 000 FCFA</b> (forfait annuel) directement sur l'un des comptes de l'Administrateur :
+                    Effectuez votre transfert de <b>1 000 FCFA</b> (forfait mensuel) ou de <b>5 000 FCFA</b> (forfait annuel) directement sur l'un des comptes de l'administrateur :
                 </p>
                 <ul style="margin: 0; padding-left: 20px; font-size: 0.88rem; color: #0f172a; line-height: 1.6; font-family: monospace;">
                     <li><b>Airtel Money :</b> +227 88 53 62 79</li>
                     <li><b>Wave / Amanata / MyNita :</b> +227 93 23 74 72</li>
                 </ul>
                 <p style="margin: 15px 0 0 0; font-size: 0.85rem; color: #15803d; font-weight: bold; line-height: 1.4;">
-                    ⚠️ Important : Cliquez sur le bouton ci-dessous pour envoyer la capture d'écran du reçu par WhatsApp à Samri Namata Boubacar afin de recevoir votre clé d'accès unique :
+                    Important : Cliquez sur le bouton ci-dessous pour envoyer la capture d'écran du reçu sur WhatsApp à Samri Namata Boubacar afin de recevoir votre clé d'accès unique :
                 </p>
                 
-                <a href=" https://wa.me/message/BW52S6WRIJFPE1" target="_blank" style="display: block; text-align: center; background-color: #25d366; color: white; border: none; padding: 12px 20px; font-size: 0.88rem; font-weight: bold; border-radius: 6px; cursor: pointer; margin-top: 12px; text-decoration: none;">
-                    💬 Envoyer le reçu sur WhatsApp
+                <a href="https://wa.me" target="_blank" style="display: block; text-align: center; background-color: #25d366; color: white; border: none; padding: 12px 20px; font-size: 0.88rem; font-weight: bold; border-radius: 6px; cursor: pointer; margin-top: 12px; text-decoration: none;">
+                    Envoyer le reçu sur WhatsApp
                 </a>
             </div>
 
             <div style="background: #f8fafc; padding: 15px; border-radius: 8px; border: 1px solid #cbd5e1; margin-bottom: 20px;">
-                <h5 style="margin: 0 0 5px 0; color: #1e293b; font-size: 0.95rem; font-weight: bold;">💳 Carte bancaire (Visa / Mastercard)</h5>
+                <h5 style="margin: 0 0 5px 0; color: #1e293b; font-size: 0.95rem; font-weight: bold;">Carte bancaire (Visa / Mastercard)</h5>
                 <p style="margin: 0 0 12px 0; font-size: 0.85rem; color: #475569; line-height: 1.4;">
                     Payez en ligne de façon sécurisée. Votre clé d'accès sera générée et activée instantanément sur votre appareil.
                 </p>
@@ -246,7 +243,7 @@
         </div>
     </div>
 
-    <!--  JAVASCRIPT HARMONISÉ AVEC LA CLASSE CSS .is-open -->
+    <!-- 🛠️ JAVASCRIPT HARMONISÉ AVEC LA CLASSE CSS .is-open -->
     <script>
         function toggleModal(id) {
             const modal = document.getElementById(id);
